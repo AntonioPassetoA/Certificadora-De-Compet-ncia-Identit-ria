@@ -1,3 +1,10 @@
+Grupo 
+Antonio Augusto Polizel Passeto
+Gabriel Pereira Garcia 
+Debora Almeida 
+Natália Barbosa
+
+
 🚀 Como rodar o sistema localmente
 1. Pré-requisitos
 
