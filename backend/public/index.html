@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <!-- 👇 ADICIONE ESSA LINHA -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Sistema de Oficinas – ELLP</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- resto do seu HTML -->
+
+  <header class="topbar">
+    <h1>Sistema de Oficinas – ELLP</h1>
+    <div id="user-info" class="user-info hidden">
+      <span id="user-name"></span>
+      <span id="user-role"></span>
+      <button id="logout-btn" class="btn btn-secondary">Sair</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- AUTENTICAÇÃO -->
+    <section id="auth-section">
+      <div class="card">
+        <h2>Entrar</h2>
+        <form id="login-form">
+          <label>
+            E-mail
+            <input type="email" id="login-email" required />
+          </label>
+          <label>
+            Senha
+            <input type="password" id="login-senha" required />
+          </label>
+          <button type="submit" class="btn">Login</button>
+        </form>
+      </div>
+
+      <div class="card">
+        <h2>Criar conta</h2>
+        <form id="register-form">
+          <label>
+            Nome
+            <input type="text" id="reg-nome" required />
+          </label>
+          <label>
+            E-mail
+            <input type="email" id="reg-email" required />
+          </label>
+          <label>
+            Senha
+            <input type="password" id="reg-senha" required />
+          </label>
+          <label>
+            Tipo de usuário
+            <select id="reg-tipo" required>
+              <option value="ALUNO">Aluno</option>
+              <option value="TUTOR">Tutor</option>
+              <option value="PROFESSOR">Professor</option>
+            </select>
+          </label>
+          <button type="submit" class="btn btn-outline">Registrar</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- DASHBOARD -->
+    <section id="dashboard-section" class="hidden">
+      <h2 id="dashboard-title">Painel</h2>
+
+      <!-- ALERTAS -->
+      <div id="alert-box" class="alert hidden"></div>
+
+      <!-- PAINEL DE ALUNO -->
+      <div id="aluno-panel" class="panel hidden">
+        <h3>Minhas oficinas</h3>
+        <div id="aluno-oficinas"></div>
+
+        <h3>Oficinas disponíveis</h3>
+        <button id="btn-carregar-oficinas" class="btn btn-small">
+          Atualizar lista de oficinas
+        </button>
+        <div id="lista-oficinas"></div>
+      </div>
+
+      <!-- PAINEL DE TUTOR -->
+      <div id="tutor-panel" class="panel hidden">
+        <h3>Oficinas que eu ministro</h3>
+        <div id="tutor-oficinas"></div>
+      </div>
+
+      <!-- PAINEL DE PROFESSOR -->
+      <div id="professor-panel" class="panel hidden">
+        <h3>Minhas oficinas (Professor)</h3>
+        <div id="prof-oficinas"></div>
+
+        <h3>Criar nova oficina</h3>
+        <form id="form-oficina">
+          <label>
+            Título
+            <input type="text" id="of-titulo" required />
+          </label>
+          <label>
+            Descrição
+            <textarea id="of-descricao" required></textarea>
+          </label>
+          <label>
+            Tema
+            <input type="text" id="of-tema" required />
+          </label>
+          <label>
+            Início
+            <input type="datetime-local" id="of-inicio" required />
+          </label>
+          <label>
+            Fim
+            <input type="datetime-local" id="of-fim" required />
+          </label>
+          <label>
+            Capacidade
+            <input type="number" id="of-capacidade" min="1" required />
+          </label>
+          <label>
+            Tutor (ID)
+            <input type="number" id="of-tutor-id" required />
+          </label>
+          <button type="submit" class="btn">Criar oficina</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <small>Projeto Final – Sistema de Oficinas ELLP</small>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

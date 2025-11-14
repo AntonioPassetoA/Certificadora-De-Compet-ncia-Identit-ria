@@ -1,0 +1,12 @@
+# Node
+backend/node_modules/
+backend/npm-debug.log*
+backend/package-lock.json
+
+# Ambiente / segredos
+backend/.env
+*.env
+
+# Sistema
+.DS_Store
+Thumbs.db
