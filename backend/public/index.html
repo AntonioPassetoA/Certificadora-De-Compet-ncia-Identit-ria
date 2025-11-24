@@ -89,12 +89,38 @@
       <div id="tutor-panel" class="panel hidden">
         <h3>Oficinas que eu ministro</h3>
         <div id="tutor-oficinas"></div>
+        <!-- Detalhes da oficina (visível ao tutor após clicar em Gerenciar) -->
+        <div id="workshop-detail" class="card hidden">
+          <h4 id="detail-title">Detalhes da oficina</h4>
+          <div id="detail-meta"></div>
+          <div class="controls-row">
+            <label style="flex:1">
+              Data do encontro
+              <input type="date" id="attendance-date" />
+            </label>
+            <button id="btn-mark-all" class="btn btn-small">Marcar todos</button>
+            <button id="btn-mark-attendance" class="btn">Marcar presença</button>
+          </div>
+
+          <h5>Alunos inscritos</h5>
+          <div id="detail-students"></div>
+
+          <h5>Histórico de presenças</h5>
+          <div id="attendance-history"></div>
+        </div>
       </div>
 
       <!-- PAINEL DE PROFESSOR -->
       <div id="professor-panel" class="panel hidden">
         <h3>Minhas oficinas (Professor)</h3>
         <div id="prof-oficinas"></div>
+
+        <h3>Relatórios</h3>
+        <div id="prof-reports" class="card">
+          <button id="btn-load-reports" class="btn btn-small">Carregar relatórios</button>
+          <button id="btn-export-csv" class="btn btn-small">Exportar CSV</button>
+          <div id="reports-list"></div>
+        </div>
 
         <h3>Criar nova oficina</h3>
         <form id="form-oficina">

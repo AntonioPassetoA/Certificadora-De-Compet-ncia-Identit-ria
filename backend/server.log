@@ -1,0 +1,26 @@
+[dotenv@17.2.3] injecting env (9) from .env -- tip: 🗂️ backup and recover secrets: https://dotenvx.com/ops
+[dotenv@17.2.3] injecting env (0) from .env -- tip: 🔑 add access controls to secrets: https://dotenvx.com/ops
+✅ Conectado ao banco MySQL com sucesso!
+Servidor rodando na porta 3000
+Erro ao verificar token: JsonWebTokenError: invalid signature
+    at /Users/debora/Documents/Web-back/Certificadora-De-Compet-ncia-Identit-ria/backend/node_modules/jsonwebtoken/verify.js:171:19
+    at getSecret (/Users/debora/Documents/Web-back/Certificadora-De-Compet-ncia-Identit-ria/backend/node_modules/jsonwebtoken/verify.js:97:14)
+    at module.exports [as verify] (/Users/debora/Documents/Web-back/Certificadora-De-Compet-ncia-Identit-ria/backend/node_modules/jsonwebtoken/verify.js:101:10)
+    at autenticarToken (/Users/debora/Documents/Web-back/Certificadora-De-Compet-ncia-Identit-ria/backend/src/middlewares/authMiddleware.js:17:25)
+    at Layer.handleRequest (/Users/debora/Documents/Web-back/Certificadora-De-Compet-ncia-Identit-ria/backend/node_modules/router/lib/layer.js:152:17)
+    at next (/Users/debora/Documents/Web-back/Certificadora-De-Compet-ncia-Identit-ria/backend/node_modules/router/lib/route.js:157:13)
+    at Route.dispatch (/Users/debora/Documents/Web-back/Certificadora-De-Compet-ncia-Identit-ria/backend/node_modules/router/lib/route.js:117:3)
+    at handle (/Users/debora/Documents/Web-back/Certificadora-De-Compet-ncia-Identit-ria/backend/node_modules/router/index.js:435:11)
+    at Layer.handleRequest (/Users/debora/Documents/Web-back/Certificadora-De-Compet-ncia-Identit-ria/backend/node_modules/router/lib/layer.js:152:17)
+    at /Users/debora/Documents/Web-back/Certificadora-De-Compet-ncia-Identit-ria/backend/node_modules/router/index.js:295:15
+Erro ao verificar token: JsonWebTokenError: jwt malformed
+    at module.exports [as verify] (/Users/debora/Documents/Web-back/Certificadora-De-Compet-ncia-Identit-ria/backend/node_modules/jsonwebtoken/verify.js:70:17)
+    at autenticarToken (/Users/debora/Documents/Web-back/Certificadora-De-Compet-ncia-Identit-ria/backend/src/middlewares/authMiddleware.js:17:25)
+    at Layer.handleRequest (/Users/debora/Documents/Web-back/Certificadora-De-Compet-ncia-Identit-ria/backend/node_modules/router/lib/layer.js:152:17)
+    at next (/Users/debora/Documents/Web-back/Certificadora-De-Compet-ncia-Identit-ria/backend/node_modules/router/lib/route.js:157:13)
+    at Route.dispatch (/Users/debora/Documents/Web-back/Certificadora-De-Compet-ncia-Identit-ria/backend/node_modules/router/lib/route.js:117:3)
+    at handle (/Users/debora/Documents/Web-back/Certificadora-De-Compet-ncia-Identit-ria/backend/node_modules/router/index.js:435:11)
+    at Layer.handleRequest (/Users/debora/Documents/Web-back/Certificadora-De-Compet-ncia-Identit-ria/backend/node_modules/router/lib/layer.js:152:17)
+    at /Users/debora/Documents/Web-back/Certificadora-De-Compet-ncia-Identit-ria/backend/node_modules/router/index.js:295:15
+    at param (/Users/debora/Documents/Web-back/Certificadora-De-Compet-ncia-Identit-ria/backend/node_modules/router/index.js:600:14)
+    at param (/Users/debora/Documents/Web-back/Certificadora-De-Compet-ncia-Identit-ria/backend/node_modules/router/index.js:610:14)

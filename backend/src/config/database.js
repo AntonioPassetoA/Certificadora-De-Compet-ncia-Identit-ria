@@ -1,19 +1,21 @@
-const { Sequelize } = require('sequelize');
-require('dotenv').config();
+const { Sequelize } = require("sequelize");
+require("dotenv").config();
 
-console.log('DB_USER carregado:', `"${process.env.DB_USER}"`);
-console.log('DB_PASSWORD carregado:', `"${process.env.DB_PASSWORD}"`);
+const DB_NAME = process.env.DB_NAME || "oficinas_db";
+const DB_USER = process.env.DB_USER || "root";
+const DB_PASS = process.env.DB_PASS || "";
+const DB_HOST = process.env.DB_HOST || "127.0.0.1";
+const DB_PORT = process.env.DB_PORT ? parseInt(process.env.DB_PORT, 10) : 3306;
 
-const sequelize = new Sequelize(
-  process.env.DB_NAME,
-  process.env.DB_USER,
-  process.env.DB_PASSWORD,
-  {
-    host: process.env.DB_HOST,
-    port: process.env.DB_PORT,
-    dialect: 'mysql',
-    logging: false,
-  }
-);
+const sequelize = new Sequelize(DB_NAME, DB_USER, DB_PASS, {
+  host: DB_HOST,
+  port: DB_PORT,
+  dialect: "mysql",
+  logging: false,
+  define: {
+    // ajustar conforme seus modelos (timestamps gerenciados no schema)
+    timestamps: false,
+  },
+});
 
 module.exports = sequelize;
