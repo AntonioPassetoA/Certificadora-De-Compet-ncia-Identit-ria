@@ -165,6 +165,26 @@ textarea {
   background: #ffffff;
 }
 
+/* Workshop detail */
+#workshop-detail {
+  margin-top: 12px;
+}
+
+.student-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 10px;
+  border-bottom: 1px dashed var(--border);
+}
+
+.student-row:last-child { border-bottom: none; }
+
+.student-name { font-weight: 600; }
+.student-email { font-size: 0.85rem; color: var(--text-muted); }
+
+.controls-row { display:flex; gap:8px; align-items:center; margin-top:8px; }
+
 .oficina-title {
   font-weight: 600;
 }
@@ -223,4 +243,53 @@ textarea {
   border-radius: var(--radius);
   border: 1px solid var(--border);
   box-shadow: 0 8px 20px rgba(15, 23, 42, 0.05);
+}
+
+/* Relatórios: aumentar largura e tornar tabela responsiva */
+#prof-reports {
+  width: 100%;               /* ocupar largura disponível no painel do professor */
+  max-width: 1100px;        /* limite superior para telas grandes */
+}
+
+.reports-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+}
+.reports-table thead th {
+  text-align: left;
+  padding: 8px 10px;
+  background: transparent;
+  color: var(--text-main);
+  border-bottom: 1px solid var(--border);
+}
+.reports-table tbody td {
+  padding: 8px 10px;
+  border-bottom: 1px dashed var(--border);
+  word-break: break-word; /* permite quebrar texto longo */
+}
+
+@media (max-width: 768px) {
+  .reports-table thead {
+    display: none; /* simplifica para mobile */
+  }
+  .reports-table, .reports-table tbody, .reports-table tr, .reports-table td {
+    display: block;
+    width: 100%;
+  }
+  .reports-table tr { margin-bottom: 12px; }
+  .reports-table td {
+    text-align: right;
+    padding-left: 50%;
+    position: relative;
+  }
+  .reports-table td::before {
+    content: attr(data-label);
+    position: absolute;
+    left: 10px;
+    width: 45%;
+    white-space: nowrap;
+    text-align: left;
+    font-weight: 600;
+  }
 }
